@@ -11,185 +11,184 @@ hero:
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758116894/398.Make-It-Rain_cad0hn.svg
 blocks:
-
-  - type: editorial
+- type: editorial
+  ui:
     direction: rtl
-    surtitle: Tarifs
-    title: Installation à partir de 1 800 € HT
-    text: >-
-      En complément de l’abonnement mensuel, des frais d’installation sont nécessaire pour mettre votre site en place dans les meilleures conditions.
+  surtitle: Tarifs
+  title: Installation à partir de 1 800 € HT
+  text: 'En complément de l’abonnement mensuel, des frais d’installation sont nécessaire pour mettre votre site en place dans les meilleures conditions.
 
-      
-      Ce service comprend :
 
-      * L’installation complète du site ;
-      
-      * La mise en place du thème Architectify ;
+    Ce service comprend :
 
-      * Ajout du logo, couleurs et typographies du cabinet ;
-      
-      * La personnalisation du CMS selon vos besoins ;
-      
-      * La configuration du nom de domaine.
-    image:
-      src: https://res.cloudinary.com/uncinq/image/upload/v1758117377/541.Meditation-Moment_eu5c1h.svg
+    * L’installation complète du site ;
 
-  - type: comparison
-    heading:
-      surtitle: Forfaits 
-      title: Un site Web de grande qualité à un prix adapté à la taille de votre cabinet
-      text: En complément de l’installation, un abonnement mensuel est requi.
+    * La mise en place du thème Architectify ;
+
+    * Ajout du logo, couleurs et typographies du cabinet ;
+
+    * La personnalisation du CMS selon vos besoins ;
+
+    * La configuration du nom de domaine.'
+  image:
+    src: https://res.cloudinary.com/uncinq/image/upload/v1758117377/541.Meditation-Moment_eu5c1h.svg
+- type: comparison
+  ui:
     column: 3
-    items:
-      - title: Pack Indépendant
-        text: Pour un architecte indépendant.
-        offer:
-          price: 39
-          frequency: HT /mois
-          text: Facturé chaque mois via Stripe (ou 468 € HT à chaque début d’année).
-        arguments:
-          - text: Licence Architectify
-            icon: patch-check
-          - text: Editeur de contenu dédié
-            icon: pencil-square
-          - text: Hébergement du site Web
-            icon: database-check
-          - text: Sécurisé maximale
-            icon: shield-check
-          - text: Responsive
-            icon: phone
-          - text: Référencement soigné
-            icon: search-heart
-          - text: Accessible à tous
-            icon: universal-access-circle
-          - text: Conforme au RGPD
-            icon: heart
-          - text: Eco-conçu
-            icon: tree
-          - text: Maintenance du site Web
-            icon: clock-history
-          - text: Support technique
-            icon: hand-thumbs-up
-          - text: Actualité
-            icon: check
-          - text: Pages
-            icon: check
-          - text: Projets
-            icon: check
-          - text: Publications
-            icon: check
-        cta:
-          url: /contact/
-          text: Nous contacter
-      - title: Pack Associés
-        text: Pour un cabinet de plusieurs collaborateurs.
-        offer:
-          price: 69
-          frequency: HT /mois
-          text: Facturé chaque mois via Stripe (ou 828 € HT à chaque début d’année).
-        arguments:
-          - text: Licence Architectify
-            icon: patch-check
-          - text: Editeur de contenu dédié
-            icon: pencil-square
-          - text: Hébergement du site Web
-            icon: database-check
-          - text: Sécurisé maximale
-            icon: shield-check
-          - text: Responsive
-            icon: phone
-          - text: Référencement soigné
-            icon: search-heart
-          - text: Accessible à tous
-            icon: universal-access-circle
-          - text: Conforme au RGPD
-            icon: heart
-          - text: Eco-conçu
-            icon: tree
-          - text: Maintenance du site Web
-            icon: clock-history
-          - text: Support technique
-            icon: hand-thumbs-up
-          - text: Actualité
-            icon: check
-          - text: Equipe
-            icon: check
-          - text: Pages
-            icon: check
-          - text: Projets
-            icon: check
-          - text: Publications
-            icon: check
-        cta:
-          url: /contact/
-          text: Nous contacter
-      - title: Pack International
-        text: Pour plusieurs cabinets.
-        offer:
-          price: 99
-          frequency: HT /mois
-          text: Facturé chaque mois via Stripe (ou 1188 € HT à chaque début d’année).
-        arguments:
-          - text: Licence Architectify
-            icon: patch-check
-          - text: Editeur de contenu dédié
-            icon: pencil-square
-          - text: Hébergement du site Web
-            icon: database-check
-          - text: Sécurisé maximale
-            icon: shield-check
-          - text: Responsive
-            icon: phone
-          - text: Référencement soigné
-            icon: search-heart
-          - text: Accessible à tous
-            icon: universal-access-circle
-          - text: Conforme au RGPD
-            icon: heart
-          - text: Eco-conçu
-            icon: tree
-          - text: Maintenance du site Web
-            icon: clock-history
-          - text: Support technique
-            icon: hand-thumbs-up
-          - text: Actualité
-            icon: check
-          - text: Cabinets
-            icon: check
-          - text: Equipe
-            icon: check
-          - text: Pages
-            icon: check
-          - text: Projets
-            icon: check
-          - text: Publications
-            icon: check
-        cta:
-          url: /contact/
-          text: Nous contacter
-        
-  - type: informations
-    heading:
-      surtitle: Options
-      title: Ajout de fonctionnalités
-      text: Toutes les options sont facturées **10€/mois** HT.
-    column: 3
-    items:
-      - icon: cloud-arrow-up
-        title: Images
-        text: Hébergement des images sur un CDN garantissant un chargement ultra-rapide et un espace de stockage considérablement étendu.
-      - icon: globe
-        title: Multilingue
-        text: Site Web en plusieurs langues.
-  
-  - type: editorial
-    background: true
-    surtitle: Image de marque
-    title: Identité et design personnalisé ?
-    text: Oui, si vous désirez un design spécifique hors des thèmes proposés gratuitement, notre graphiste pourra dans ce cas intervenir pour réaliser les maquettes. Ceci engendrera un coût supplémentaire au démarage variable en fonction de vos besoins.
-    image:
-      src: https://res.cloudinary.com/uncinq/image/upload/v1758116531/166.Painting_bvgs0f.svg
+  heading:
+    surtitle: Forfaits
+    title: Un site Web de grande qualité à un prix adapté à la taille de votre cabinet
+    text: En complément de l’installation, un abonnement mensuel est requi.
+  items:
+  - title: Pack Indépendant
+    text: Pour un architecte indépendant.
+    offer:
+      price: 39
+      frequency: HT /mois
+      text: Facturé chaque mois via Stripe (ou 468 € HT à chaque début d’année).
+    arguments:
+    - text: Licence Architectify
+      icon: badge-check
+    - text: Editeur de contenu dédié
+      icon: square-pen
+    - text: Hébergement du site Web
+      icon: database
+    - text: Sécurisé maximale
+      icon: shield-check
+    - text: Responsive
+      icon: smartphone
+    - text: Référencement soigné
+      icon: search-check
+    - text: Accessible à tous
+      icon: circle-person-arms-spread
+    - text: Conforme au RGPD
+      icon: heart
+    - text: Eco-conçu
+      icon: tree-deciduous
+    - text: Maintenance du site Web
+      icon: rotate-cw-clock
+    - text: Support technique
+      icon: thumbs-up
+    - text: Actualité
+      icon: check
+    - text: Pages
+      icon: check
+    - text: Projets
+      icon: check
+    - text: Publications
+      icon: check
     cta:
       url: /contact/
       text: Nous contacter
+  - title: Pack Associés
+    text: Pour un cabinet de plusieurs collaborateurs.
+    offer:
+      price: 69
+      frequency: HT /mois
+      text: Facturé chaque mois via Stripe (ou 828 € HT à chaque début d’année).
+    arguments:
+    - text: Licence Architectify
+      icon: badge-check
+    - text: Editeur de contenu dédié
+      icon: square-pen
+    - text: Hébergement du site Web
+      icon: database
+    - text: Sécurisé maximale
+      icon: shield-check
+    - text: Responsive
+      icon: smartphone
+    - text: Référencement soigné
+      icon: search-check
+    - text: Accessible à tous
+      icon: circle-person-arms-spread
+    - text: Conforme au RGPD
+      icon: heart
+    - text: Eco-conçu
+      icon: tree-deciduous
+    - text: Maintenance du site Web
+      icon: rotate-cw-clock
+    - text: Support technique
+      icon: thumbs-up
+    - text: Actualité
+      icon: check
+    - text: Equipe
+      icon: check
+    - text: Pages
+      icon: check
+    - text: Projets
+      icon: check
+    - text: Publications
+      icon: check
+    cta:
+      url: /contact/
+      text: Nous contacter
+  - title: Pack International
+    text: Pour plusieurs cabinets.
+    offer:
+      price: 99
+      frequency: HT /mois
+      text: Facturé chaque mois via Stripe (ou 1188 € HT à chaque début d’année).
+    arguments:
+    - text: Licence Architectify
+      icon: badge-check
+    - text: Editeur de contenu dédié
+      icon: square-pen
+    - text: Hébergement du site Web
+      icon: database
+    - text: Sécurisé maximale
+      icon: shield-check
+    - text: Responsive
+      icon: smartphone
+    - text: Référencement soigné
+      icon: search-check
+    - text: Accessible à tous
+      icon: circle-person-arms-spread
+    - text: Conforme au RGPD
+      icon: heart
+    - text: Eco-conçu
+      icon: tree-deciduous
+    - text: Maintenance du site Web
+      icon: rotate-cw-clock
+    - text: Support technique
+      icon: thumbs-up
+    - text: Actualité
+      icon: check
+    - text: Cabinets
+      icon: check
+    - text: Equipe
+      icon: check
+    - text: Pages
+      icon: check
+    - text: Projets
+      icon: check
+    - text: Publications
+      icon: check
+    cta:
+      url: /contact/
+      text: Nous contacter
+- type: informations
+  ui:
+    column: 3
+  heading:
+    surtitle: Options
+    title: Ajout de fonctionnalités
+    text: Toutes les options sont facturées **10€/mois** HT.
+  items:
+  - icon: cloud-upload
+    title: Images
+    text: Hébergement des images sur un CDN garantissant un chargement ultra-rapide et un espace de stockage considérablement étendu.
+  - icon: globe
+    title: Multilingue
+    text: Site Web en plusieurs langues.
+- type: editorial
+  ui:
+    theme: light
+  surtitle: Image de marque
+  title: Identité et design personnalisé ?
+  text: Oui, si vous désirez un design spécifique hors des thèmes proposés gratuitement, notre graphiste pourra dans ce cas intervenir pour réaliser les maquettes. Ceci engendrera un coût supplémentaire au démarage variable en fonction de vos besoins.
+  image:
+    src: https://res.cloudinary.com/uncinq/image/upload/v1758116531/166.Painting_bvgs0f.svg
+  cta:
+    url: /contact/
+    text: Nous contacter
 ---

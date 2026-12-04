@@ -8,14 +8,14 @@ links:
       - title: Architectes associés
         text: Création de site internet pour un cabinet de plusieurs architectes
         url: /usages/creation-site-internet-architectes-associes/
-      - title: Cabinet international d'architecture
-        text: Création de site internet pour plusieurs cabinets d'architecture
+      - title: Cabinet international d’architecture
+        text: Création de site internet pour plusieurs cabinets d’architecture
         url: /usages/creation-site-internet-cabinet-architecture-international/
   - title: Fonctionnalités
     url: /les-fonctionnalites/
     links:
       - title: Cabinet
-        text: Présentation du cabinet ou des cabinet
+        text: Présentation du cabinet ou des cabinets
         url: /les-fonctionnalites/cabinet/
       - title: Portfolio
         text: Présentez en détail vos projets
@@ -47,8 +47,6 @@ links:
       - title: Infrastructure moderne
         text: Découvrez l’infrastructure technique
         url: /les-avantages/infrastructure/
-  - title: Contact
-    url: /contact/
   - title: Tarifs
     url: /tarifs/
     is_highlighted: true

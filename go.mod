@@ -5,13 +5,12 @@ go 1.21
 require (
 	github.com/Splidejs/splide v4.1.3+incompatible // indirect
 	github.com/dixonandmoe/rellax v0.0.0-20240824005335-9ed6cb0aae03 // indirect
-	github.com/gohugoio/hugo-mod-bootstrap-scss/v5 v5.20300.20400 // indirect
-	github.com/gohugoio/hugo-mod-jslibs-dist/popperjs/v2 v2.21100.20000 // indirect
-	github.com/hugolify/hugolify-theme v1.27.4 // indirect
+	github.com/hugolify/hugolify-theme-design-system v0.0.0-20261203170319-18a66b52d8cb // indirect
+	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
+	github.com/hugolify/hugolify-theme/v2 v2.84.0 // indirect
+	github.com/lucide-icons/lucide v0.265.1-0.20261202155751-9ea275fb1fdd // indirect
 	github.com/midzer/tobii v3.1.3+incompatible // indirect
 	github.com/orestbida/cookieconsent v3.1.0+incompatible // indirect
-	github.com/sebousan/hugolify-content-uncinqify v0.0.0-20260217135141-3db33fdffca5 // indirect
-	github.com/sebousan/hugolify-theme-uncinqify v0.0.0-20260212143707-acfa05f78bc4 // indirect
-	github.com/twbs/bootstrap v5.3.8+incompatible // indirect
-	github.com/twbs/icons v1.13.1 // indirect
+	github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261202151556-c20952eba5d9 // indirect
+	github.com/sebousan/hugolify-theme-uncinqify/v2 v2.3.3 // indirect
 )

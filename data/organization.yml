@@ -1,0 +1,10 @@
+legal_name: Un Cinq
+address:
+  city: Bordeaux
+  country_code: FR
+contact:
+  email: architectify@uncinq.dev
+area_served:
+  - name: Worldwide
+vat_id: FR71950935866
+tax_id: '950935866'

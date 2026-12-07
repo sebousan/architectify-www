@@ -1,8 +1,8 @@
 # Architectify - Création de sites Web pour architectes
 
-Architectify est une solution de création de sites Web haut de gamme, sécurisés et ultra-rapides, spécifiquement conçue pour les cabinets d'architecture. Architecture statique moderne (Hugo + Decap CMS), hébergée sur Netlify.
+Architectify est une solution de création de sites Web haut de gamme, sécurisés et ultra-rapides, spécifiquement conçue pour les cabinets d'architecture. Architecture statique moderne (Hugo + Sveltia CMS), hébergée sur Netlify.
 
-> Solution éco-conçue, accessible (RGAA4) et conforme au RGPD (sans cookies traceurs).
+> Solution éco-conçue, accessible (conçue selon le RGAA) et respectueuse du RGPD (sans cookie).
 
 ## Usages — Pour qui ?
 
@@ -10,33 +10,45 @@ Architectify est une solution de création de sites Web haut de gamme, sécuris�
 Pour un architecte exerçant seul. Le site présente son parcours, son portfolio de projets, ses actualités et parutions, et ses coordonnées. Idéal pour asseoir une présence en ligne sérieuse et attirer de nouveaux clients.
 
 ### Architectes associés
-Pour les cabinets avec plusieurs collaborateurs. En plus de la présentation du cabinet, chaque membre de l'équipe (associés, collaborateurs, designers) dispose d'un profil individuel lié à ses projets et son bureau.
+Pour les cabinets avec plusieurs collaborateurs. En plus de la présentation du cabinet et du portfolio, chaque membre de l'équipe (associés, collaborateurs, designers) dispose d'une fiche individuelle rattachée à son cabinet.
 
 ### Cabinet international d'architecture
 Pour les structures multi-cabinets avec des équipes réparties sur plusieurs sites. Gestion de plusieurs bureaux, support multilingue en option, visibilité internationale.
 
 ## Fonctionnalités Clés
-- **Espace de gestion (CMS)** : Orienté métier (cabinet, équipe, portfolio, actualités, parutions).
+- **Espace de gestion (CMS)** : Orienté métier (portfolio de projets, types de projet, cabinets, équipe, actualités, parutions).
+- **Portfolio** : une page par projet avec galerie photos et données clés (lieu, client, surface, budget…), classement par type (maison, chalet, hôtel, restaurant…).
 - **SEO & GEO Optimisé** : Référencement local et national pour être trouvé par les clients potentiels.
-- **Sécurité et Performance** : Sites statiques ultra-rapides (100/100 performance), sans failles serveur.
-- **Accessibilité RGAA4** : Inclusion numérique totale, score 100/100.
+- **Sécurité et Performance** : sites statiques sans base de données ni extension à mettre à jour, pages préparées à l'avance pour un affichage rapide.
+- **Accessibilité** : site conçu selon le RGAA (lien d'évitement, navigation au clavier).
 - **Eco-conception** : Faible empreinte carbone, sans scripts inutiles.
-- **RGPD** : Privacy by Design, aucun cookie traceur.
+- **RGPD** : Privacy by Design, aucun cookie.
 
 ## Tarifs
 - **Pack Indépendant** : 39 €/mois HT (architecte seul)
 - **Pack Associés** : 69 €/mois HT (cabinet avec équipe)
 - **Pack International** : 99 €/mois HT (cabinets avec plusieurs bureaux)
 - Installation à partir de 1 800 € HT (configuration complète incluse)
-- Options : images CDN, multilingue (10 €/mois chacune)
+- Options : images CDN, multilingue (10 € HT par mois chacune)
+
+## Pages détaillées
+- Usages : [architecte indépendant](https://www.architectify.io/usages/creation-site-internet-architecte-independant/), [architectes associés](https://www.architectify.io/usages/creation-site-internet-architectes-associes/), [cabinet international](https://www.architectify.io/usages/creation-site-internet-cabinet-architecture-international/)
+- Fonctionnalités : [cabinet](https://www.architectify.io/les-fonctionnalites/cabinet/), [portfolio de projets](https://www.architectify.io/les-fonctionnalites/projets/), [équipe](https://www.architectify.io/les-fonctionnalites/equipe/), [actualités et parutions](https://www.architectify.io/les-fonctionnalites/actualite-parutions/)
+- Avantages : [sécurité](https://www.architectify.io/les-avantages/securite-maximale/), [éco-conception](https://www.architectify.io/les-avantages/eco-conception/), [accessibilité](https://www.architectify.io/les-avantages/accessible-a-tous/), [référencement](https://www.architectify.io/les-avantages/referencement-soigne/), [espace d'administration](https://www.architectify.io/les-avantages/cms-oriente-metier/), [infrastructure](https://www.architectify.io/les-avantages/infrastructure/)
+
+## Contact
+- E-mail : architectify@uncinq.dev
+- Téléphone : +33 6 78 85 86 04
+- Architectify est développé par Un Cinq, à Bordeaux (France).
+- Démonstration, devis et questions : [page contact](https://www.architectify.io/contact/)
 
 ## Liens Utiles
-- [Usages](https://architectify.io/usages/)
-- [Fonctionnalités](https://architectify.io/les-fonctionnalites/)
-- [Avantages](https://architectify.io/les-avantages/)
-- [Tarifs](https://architectify.io/tarifs/)
+- [Usages](https://www.architectify.io/usages/)
+- [Fonctionnalités](https://www.architectify.io/les-fonctionnalites/)
+- [Avantages](https://www.architectify.io/les-avantages/)
+- [Tarifs](https://www.architectify.io/tarifs/)
 - [Site de démonstration](https://demo.architectify.io)
-- [Contact](https://architectify.io/contact/)
+- [Contact](https://www.architectify.io/contact/)
 
 ## Full Detail
-- [llms-full.txt](https://architectify.io/llms-full.txt)
+- [llms-full.txt](https://www.architectify.io/llms-full.txt)

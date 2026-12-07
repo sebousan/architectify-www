@@ -18,12 +18,12 @@ La solution vous permet de créer des pages projet sous la forme d’un portfoli
 ## Liste des projets
 
 {{< figure screenshot=true alt="Liste des projets dans l’espace d’administration, avec leur photo" src="https://res.cloudinary.com/uncinq/image/upload/admin-projects_lccrhu.png" legend="Espace admin : liste des projets" >}}
-{{< figure src="/images/uploads/front-projects.png" legend="Exemple de page des projets" >}}
+{{< figure screenshot=true alt="Page Projets du site de démonstration : six projets en cartes avec photo, date et type (restaurant, chalet, maison, riad)" src="https://res.cloudinary.com/uncinq/image/upload/front-projects_hjcvpu.png" legend="Exemple de page des projets" >}}
 
 ## Un projet
 
 {{< figure screenshot=true alt="Édition d’un projet : titre, description, image, types, données et galerie" src="https://res.cloudinary.com/uncinq/image/upload/admin-project_ews4in.png" legend="Espace admin : édition d’un projet" >}}
-{{< figure src="/images/uploads/front-project.png" legend="Exemple de page d’un projet" >}}
+{{< figure screenshot=true alt="Page d’un projet du site de démonstration : photo principale, galerie, lieu et type du projet" src="https://res.cloudinary.com/uncinq/image/upload/front-project_zeuqe1.png" legend="Exemple de page d’un projet" >}}
 
 ### Types de projet
 

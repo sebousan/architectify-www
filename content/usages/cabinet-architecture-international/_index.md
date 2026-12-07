@@ -25,8 +25,10 @@ blocks:
     title: À quoi pourrait ressembler votre site Web ?
     text: Découvrez un exemple concret de création de site internet pour un cabinet d'architecture international avec notre démo interactive.
   figure:
-    src: /images/uploads/front-offices.png
-    screenshot: false
+    src: https://res.cloudinary.com/uncinq/image/upload/front-offices_tckhr7.png
+    alt: >-
+      Page Bureaux du site de démonstration : Bordeaux, Londres et Paris avec leur adresse
+    screenshot: true
 - type: cta
   ctas:
   - blank: true

@@ -25,8 +25,10 @@ blocks:
     title: À quoi pourrait ressembler votre site Web ?
     text: Découvrez un exemple concret de création de site internet pour un cabinet d'architectes associés avec notre démo interactive.
   figure:
-    src: /images/uploads/front-persons.png
-    screenshot: false
+    src: https://res.cloudinary.com/uncinq/image/upload/front-persons_gyqvgv.png
+    alt: >-
+      Page Équipe du site de démonstration : trois personnes en cartes avec photo et présentation
+    screenshot: true
 - type: cta
   ctas:
   - blank: true

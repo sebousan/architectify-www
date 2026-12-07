@@ -19,12 +19,12 @@ La solution vous permet de créer différent profil de personne.
 ## Liste des personnes
 
 {{< figure screenshot=true alt="Liste des personnes de l’équipe dans l’espace d’administration, avec leur photo" src="https://res.cloudinary.com/uncinq/image/upload/admin-persons_h1ubjj.png" legend="Espace admin : liste des personnes" >}}
-{{< figure src="/images/uploads/front-persons.png" legend="Exemple de page des personnes" >}}
+{{< figure screenshot=true alt="Page Équipe du site de démonstration : trois personnes en cartes avec photo et présentation" src="https://res.cloudinary.com/uncinq/image/upload/front-persons_gyqvgv.png" legend="Exemple de page des personnes" >}}
 
 ## Une personne
 
 {{< figure screenshot=true alt="Édition d’une personne : prénom, nom, description, photo, lieux, langues et contact" src="https://res.cloudinary.com/uncinq/image/upload/admin-person_n2dbg5.png" legend="Espace admin : édition d’une personne" >}}
-{{< figure src="/images/uploads/front-person.png" legend="Exemple de page d’une personne" >}}
+{{< figure screenshot=true alt="Fiche d’une personne du site de démonstration : photo, présentation, contact, cabinet de rattachement et dernières actualités" src="https://res.cloudinary.com/uncinq/image/upload/front-person_ku09cz.png" legend="Exemple de page d’une personne" >}}
 
 ### Rattachée à un ou plusieurs cabinets
 

@@ -5,8 +5,8 @@ title: Architecte indépendant
 url: usages/creation-site-internet-architecte-independant
 description: Une présentation claire de vous-même ainsi que vos projets et domaines d'expertise.
 seo:
-  title: Création site internet pour architecte indépendant
-  description: Créez votre site internet professionnel d'architecte indépendant. Présentez vos projets, votre portfolio et vos coordonnées avec un site web moderne, sécurisé et facile à gérer. Solution clé en main pour développer votre visibilité en ligne.
+  title: "Création site internet architecte indépendant"
+  description: "Créez le site internet de votre cabinet d’architecte indépendant : parcours, portfolio de projets et coordonnées, avec un site rapide, sécurisé et facile à gérer."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116656/306.Architect_c31h7v.svg
 hero:
@@ -66,7 +66,7 @@ blocks:
     text: La création de site internet pour architecte inclut un éditeur intuitif pour gérer votre contenu sans compétences techniques.
   figure:
     screenshot: true
-    src: https://res.cloudinary.com/uncinq/image/upload/v1759158628/screenshot-architectify-decapcms-home_cki5ci.png
+    src: https://res.cloudinary.com/uncinq/image/upload/v1796649752/screenshot-architectify-sveltiacms-home_lsaqkz.png
     legend: Page d'accueil de votre éditeur de contenu
 - type: informations
   ui:

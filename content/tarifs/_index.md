@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Tarifs et forfaits
 description: En fonction des besoins et de la taille du cabinet.
+seo:
+  title: "Tarifs création de site internet pour architecte"
+  description: "Pack Indépendant 39 € HT, Associés 69 € HT, International 99 € HT par mois. Installation à partir de 1 800 € HT, hébergement et maintenance inclus."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116894/398.Make-It-Rain_cad0hn.svg
 hero:
@@ -16,7 +19,7 @@ blocks:
     direction: rtl
   surtitle: Tarifs
   title: Installation à partir de 1 800 € HT
-  text: 'En complément de l’abonnement mensuel, des frais d’installation sont nécessaire pour mettre votre site en place dans les meilleures conditions.
+  text: 'En complément de l’abonnement mensuel, des frais d’installation sont nécessaires pour mettre votre site en place dans les meilleures conditions.
 
 
     Ce service comprend :
@@ -38,14 +41,14 @@ blocks:
   heading:
     surtitle: Forfaits
     title: Un site Web de grande qualité à un prix adapté à la taille de votre cabinet
-    text: En complément de l’installation, un abonnement mensuel est requi.
+    text: En complément de l’installation, un abonnement mensuel est requis.
   items:
   - title: Pack Indépendant
     text: Pour un architecte indépendant.
     offer:
       price: 39
       frequency: HT /mois
-      text: Facturé chaque mois via Stripe (ou 468 € HT à chaque début d’année).
+      text: Facturé chaque mois via Stripe (ou à chaque début d’année).
     arguments:
     - text: Licence Architectify
       icon: badge-check
@@ -85,7 +88,7 @@ blocks:
     offer:
       price: 69
       frequency: HT /mois
-      text: Facturé chaque mois via Stripe (ou 828 € HT à chaque début d’année).
+      text: Facturé chaque mois via Stripe (ou à chaque début d’année).
     arguments:
     - text: Licence Architectify
       icon: badge-check
@@ -127,7 +130,7 @@ blocks:
     offer:
       price: 99
       frequency: HT /mois
-      text: Facturé chaque mois via Stripe (ou 1188 € HT à chaque début d’année).
+      text: Facturé chaque mois via Stripe (ou à chaque début d’année).
     arguments:
     - text: Licence Architectify
       icon: badge-check
@@ -185,7 +188,7 @@ blocks:
     theme: light
   surtitle: Image de marque
   title: Identité et design personnalisé ?
-  text: Oui, si vous désirez un design spécifique hors des thèmes proposés gratuitement, notre graphiste pourra dans ce cas intervenir pour réaliser les maquettes. Ceci engendrera un coût supplémentaire au démarage variable en fonction de vos besoins.
+  text: Oui, si vous désirez un design spécifique hors des thèmes proposés gratuitement, notre graphiste pourra dans ce cas intervenir pour réaliser les maquettes. Ceci engendrera un coût supplémentaire au démarrage variable en fonction de vos besoins.
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758116531/166.Painting_bvgs0f.svg
   cta:

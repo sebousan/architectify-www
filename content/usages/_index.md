@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Usages
 description: Pour tous les professionnels exerçant dans le domaine de l'architecture.
+seo:
+  title: "Usages : site internet pour cabinet d’architecture"
+  description: "Architecte indépendant, architectes associés ou cabinet d’architecture international : trois packs Architectify adaptés à la taille de votre cabinet."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116656/306.Architect_c31h7v.svg
 hero:

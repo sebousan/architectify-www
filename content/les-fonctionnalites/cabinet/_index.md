@@ -3,6 +3,9 @@ isPage: true
 draft: false
 title: Présentation du cabinet
 description: Ajouter un ou différents lieux et leurs informations de contact.
+seo:
+  title: "Présenter son cabinet d’architecture en ligne"
+  description: "Créez la fiche d’un ou plusieurs cabinets : adresse, contacts, réseaux sociaux et description, pour être facilement joint par vos clients."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116606/188.Buildings_yqccmw.svg
 hero: 
@@ -15,7 +18,7 @@ La solution vous permet de créer votre cabinet mais aussi d’en créer plusieu
 
 ## Liste des cabinets
 
-{{< figure src="/images/uploads/admin-cabinets.png" legend="Espace admin : liste des cabinets" >}}
+{{< figure screenshot=true alt="Liste des cabinets dans l’espace d’administration : Bordeaux, Londres et Paris" src="https://res.cloudinary.com/uncinq/image/upload/admin-cabinets_oozesg.png" legend="Espace admin : liste des cabinets" >}}
 {{< figure src="/images/uploads/front-offices.png" legend="Exemple de page des cabinets" >}}
 
 ## Un cabinet
@@ -24,7 +27,7 @@ La solution vous permet de créer votre cabinet mais aussi d’en créer plusieu
 Titre, description, image par défaut, contenu…\
 Voir ci-après le détail de l'édition de l’adresse et du contact.
 
-{{< figure src="/images/uploads/admin-cabinet.png" legend="Espace admin : édition d’un cabinet" >}}
+{{< figure screenshot=true alt="Édition d’un cabinet : titre, description, adresse, contact et image" src="https://res.cloudinary.com/uncinq/image/upload/admin-cabinet_mbxkft.png" legend="Espace admin : édition d’un cabinet" >}}
 {{< figure src="/images/uploads/front-office.png" legend="Exemple de page d’un cabinet" >}}
 
 ### Adresse
@@ -34,15 +37,12 @@ L’adresse postale en détail :
 * Ville
 * Pays
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759310737/admin-address_ys1vfr.png" legend="Espace admin : édition d’une adresse" >}}
+{{< figure screenshot=true alt="Bloc Adresse d’un cabinet : rue, code postal, ville et pays" src="https://res.cloudinary.com/uncinq/image/upload/admin-address_skkoo1.png" legend="Espace admin : édition d’une adresse" >}}
 
 ### Contact
-Vous pouvez ajouter différents types de contact pour votre cabinet, actuellement les champs de saisis possibles sont :
-* Email  
+Vous pouvez ajouter différents types de contact pour votre cabinet, voici les champs disponibles :
+* E-mail
 * Numéro de téléphone
-* Numéro de fax
-* Lien Linkedin
-* Nom d’utlisateur Twitter
-* Nom d’utlisateur Instagram
+* Réseaux sociaux (LinkedIn, X, Instagram…)
 
-{{< figure src="https://res.cloudinary.com/uncinq/image/upload/v1759310747/admin-contact_azyvf7.png" legend="Espace admin : édition des informations de contact" >}}
+{{< figure screenshot=true alt="Bloc Contact d’un cabinet : e-mail, téléphone et réseaux sociaux" src="https://res.cloudinary.com/uncinq/image/upload/admin-contact_v9vp8j.png" legend="Espace admin : édition des informations de contact" >}}

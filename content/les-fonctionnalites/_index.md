@@ -2,6 +2,9 @@
 isPage: true
 draft: false
 title: Les fonctionnalités
+seo:
+  title: "Fonctionnalités d’un site internet d’architecte"
+  description: "Portfolio de projets, équipe, cabinets, actualités et parutions presse : toutes les fonctionnalités du site internet Architectify pour architectes."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116479/147.Multitasking_wqtjvy.svg
 hero:

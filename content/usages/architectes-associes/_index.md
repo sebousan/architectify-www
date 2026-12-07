@@ -5,8 +5,8 @@ title: Architectes associés
 url: usages/creation-site-internet-architectes-associes
 description: Vos projets et la présentation de votre cabinet ainsi que les différents membres de l'équipe.
 seo:
-  title: Création site internet pour cabinet d'architectes associés
-  description: Créez votre site internet professionnel pour cabinet d'architectes associés. Présentez votre équipe, votre portfolio et vos coordonnées avec un site web moderne, sécurisé et facile à gérer.
+  title: "Création site internet architectes associés"
+  description: "Créez le site internet de votre cabinet d’architectes associés : présentation du cabinet, profil de chaque membre, portfolio de projets, actualités et parutions."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116609/194.High-Five_oww259.svg
 hero:
@@ -75,7 +75,7 @@ blocks:
     text: La création de site internet pour cabinet d'architectes inclut un éditeur intuitif pour gérer votre contenu sans compétences techniques.
   figure:
     screenshot: true
-    src: https://res.cloudinary.com/uncinq/image/upload/v1759158628/screenshot-architectify-decapcms-home_cki5ci.png
+    src: https://res.cloudinary.com/uncinq/image/upload/v1796649752/screenshot-architectify-sveltiacms-home_lsaqkz.png
     legend: Page d'accueil de votre éditeur de contenu
 - type: informations
   ui:

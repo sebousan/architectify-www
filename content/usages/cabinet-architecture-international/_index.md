@@ -5,8 +5,8 @@ title: Cabinet d'architecture international
 url: usages/creation-site-internet-cabinet-architecture-international
 description: Tous vos cabinets et vos équipes, votre actualité, vos projets, en français ou en plusieurs langues.
 seo:
-  title: Création site internet pour cabinet d'architecture international
-  description: Créez votre site internet professionnel pour cabinet d'architecture international. Présentez vos différents cabinets, votre équipe multilingue et vos réalisations mondiales avec un site web moderne et sécurisé.
+  title: "Site internet pour cabinet d’architecture international"
+  description: "Créez le site internet de votre cabinet d’architecture international : plusieurs bureaux, équipes, projets et actualités, en français ou multilingue."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116887/386.Remote-Meeting_kjfdvr.svg
 hero:
@@ -75,7 +75,7 @@ blocks:
     text: La création de site internet pour cabinet d'architecture international inclut un éditeur multilingue intuitif pour gérer votre contenu sans frontières.
   figure:
     screenshot: true
-    src: https://res.cloudinary.com/uncinq/image/upload/v1759158628/screenshot-architectify-decapcms-home_cki5ci.png
+    src: https://res.cloudinary.com/uncinq/image/upload/v1796649752/screenshot-architectify-sveltiacms-home_lsaqkz.png
     legend: Page d'accueil de votre éditeur de contenu
 - type: informations
   ui:

@@ -6,12 +6,12 @@ require (
 	github.com/Splidejs/splide v4.1.3+incompatible // indirect
 	github.com/dixonandmoe/rellax v0.0.0-20240824005335-9ed6cb0aae03 // indirect
 	github.com/hugolify/hugolify-theme-casestudies/v2 v2.3.0 // indirect
-	github.com/hugolify/hugolify-theme-design-system v0.0.0-20261203170319-18a66b52d8cb // indirect
+	github.com/hugolify/hugolify-theme-design-system v0.0.0-20261211083300-8eae4331f261 // indirect
 	github.com/hugolify/hugolify-theme-icons v1.9.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-lucide v1.0.0 // indirect
 	github.com/hugolify/hugolify-theme-icons-simple-icons v1.0.0 // indirect
-	github.com/hugolify/hugolify-theme/v2 v2.84.0 // indirect
-	github.com/lucide-icons/lucide v0.265.1-0.20261207145600-e284334dbe0a // indirect
+	github.com/hugolify/hugolify-theme/v2 v2.88.0 // indirect
+	github.com/lucide-icons/lucide v0.265.1-0.20261211185915-bc3f40176b3c // indirect
 	github.com/midzer/tobii v3.2.1+incompatible // indirect
 	github.com/orestbida/cookieconsent v3.3.1+incompatible // indirect
 	github.com/sebousan/hugolify-content-uncinqify/v2 v2.0.0-20261202151556-c20952eba5d9 // indirect

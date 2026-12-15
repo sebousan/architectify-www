@@ -101,13 +101,6 @@
     --btn-color-text: var(--color-brand);
   }
 
-  /* A case study thumbnail is a client logo, white on transparent for Le 52:
-     it keeps the light grey ground it had in v1, which tokens/site.css takes
-     off every other media of the site. */
-  .casestudy {
-    --item-media-color-background: var(--color-gray-50);
-  }
-
   /* The name of a pack reads as a heading, blue and large, like the h3 of
      the SASS pricing cards; the design system sizes it as an item title. */
   .comparison .title {

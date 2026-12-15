@@ -16,7 +16,6 @@ git clone git@github.com:sebousan/lawyerify-www.git
 
 Types supportés par le thème et l’admin
 
-- casestudies
 - pages
 
 ## Documentation

@@ -25,8 +25,10 @@ blocks:
     title: À quoi pourrait ressembler votre site Web ?
     text: Découvrez un exemple concret de création de site internet pour un architecte indépendant avec notre démo interactive.
   figure:
-    src: /images/uploads/front-projects.png
-    screenshot: false
+    src: https://res.cloudinary.com/uncinq/image/upload/front-projects_hjcvpu.png
+    alt: >-
+      Page Projets du site de démonstration : six projets en cartes avec photo, date et type (restaurant, chalet, maison, riad)
+    screenshot: true
 - type: cta
   ctas:
   - blank: true

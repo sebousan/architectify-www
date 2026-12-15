@@ -19,7 +19,7 @@ La solution vous permet de créer votre cabinet mais aussi d’en créer plusieu
 ## Liste des cabinets
 
 {{< figure screenshot=true alt="Liste des cabinets dans l’espace d’administration : Bordeaux, Londres et Paris" src="https://res.cloudinary.com/uncinq/image/upload/admin-cabinets_oozesg.png" legend="Espace admin : liste des cabinets" >}}
-{{< figure src="/images/uploads/front-offices.png" legend="Exemple de page des cabinets" >}}
+{{< figure screenshot=true alt="Page Bureaux du site de démonstration : Bordeaux, Londres et Paris avec leur adresse" src="https://res.cloudinary.com/uncinq/image/upload/front-offices_tckhr7.png" legend="Exemple de page des cabinets" >}}
 
 ## Un cabinet
 
@@ -28,7 +28,7 @@ Titre, description, image par défaut, contenu…\
 Voir ci-après le détail de l'édition de l’adresse et du contact.
 
 {{< figure screenshot=true alt="Édition d’un cabinet : titre, description, adresse, contact et image" src="https://res.cloudinary.com/uncinq/image/upload/admin-cabinet_mbxkft.png" legend="Espace admin : édition d’un cabinet" >}}
-{{< figure src="/images/uploads/front-office.png" legend="Exemple de page d’un cabinet" >}}
+{{< figure screenshot=true alt="Page du bureau de Bordeaux sur le site de démonstration : adresse, contact, photos, carte et équipe du cabinet" src="https://res.cloudinary.com/uncinq/image/upload/front-office_i3pq9p.png" legend="Exemple de page d’un cabinet" >}}
 
 ### Adresse
 L’adresse postale en détail :
